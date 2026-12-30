@@ -1,4 +1,3 @@
-![banner](https://raw.githubusercontent.com/carlosamanda/carlosamanda/main/FB_IMG_1765801990417.jpg)
 ## Hi there 👋
 
 <!--
